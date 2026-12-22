@@ -1,3 +1,6 @@
+<<<<<<< HEAD
+#Project Features
+=======
 
 # Project Features
 
@@ -14,3 +17,9 @@
 - Validate the submitted verification code or link.
 - Confirm successful email verification.
 - Activate the user's account after successful verification.
+>>>>>>> d2254685cf07bf4731765c8f0543a148cbb7257a
+
+## 5. Middleman / Broker (Jannatul Adon)
+- **T-01:** Broker Registration
+- **T-02:** Broker Profile Management
+- **T-03:** Broker Identity Verification
