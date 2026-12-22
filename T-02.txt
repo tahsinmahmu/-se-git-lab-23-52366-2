@@ -1,0 +1,14 @@
+Card Serial: T-02
+
+User Story:
+
+As a newly registered user, I want to verify my email address, So that I can confirm my email address is valid and activate my account in the Home Rental System.
+
+Acceptance Criteria:
+
+1. User receives a verification code or link at their registered email address.
+2. User can access the verification code or link from their email.
+3. User can enter the verification code or click the verification link.
+4. System validates the submitted verification code or link.
+5. System confirms that the email address has been successfully verified.
+6. System activates the user's account after successful email verification.
