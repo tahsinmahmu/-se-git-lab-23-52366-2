@@ -1,0 +1,4 @@
+As a Tenant, I want to search and filter properties by price and location
+So that I can quickly find a home that fits my specific needs and budget.
+Acceptance Criteria:
+System displays properties matching the selected price, location and bachelor-friendly filters.
