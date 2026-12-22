@@ -1,0 +1,4 @@
+As a Tenant, I want to view high-quality photos and property details
+So that I can evaluate a property virtually before committing to a visit.
+Acceptance Criteria:
+System displays property photos, descriptions, rent and location.
