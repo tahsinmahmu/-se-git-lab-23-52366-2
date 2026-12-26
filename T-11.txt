@@ -1,0 +1,10 @@
+Task ID: T-11
+Feature: Review submitted property listings
+
+As an Admin,
+I want to review submitted property listings,
+So that I can check completeness and suitability.
+
+Acceptance Criteria:
+Pending listings show submitted details and
+photos for review.
