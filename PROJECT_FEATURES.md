@@ -15,6 +15,7 @@ Allow tenant to evaluate the property virtually before a visit.
 
 
 
+<<<<<<< HEAD
 \## T-12: Approve Property Listings
 
 
@@ -24,4 +25,21 @@ Allow tenant to evaluate the property virtually before a visit.
 \- Approved listings are marked as Approved.
 
 \- Approved properties become visible in search.
+=======
+\## T-11: Review Submitted Property Listings
+
+
+
+\- Admin can review pending property listings.
+
+\- Submitted details and photos are displayed.
+
+\- Admin can check completeness and suitability.
+>>>>>>> origin/dev
+
+<<<<<<< HEAD
+T-12 
+=======
+T-11 
+>>>>>>> origin/dev
 
