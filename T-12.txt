@@ -1,0 +1,10 @@
+Task ID: T-12
+Feature: Approve property listings
+
+As an Admin,
+I want to approve property listings,
+So that I can publish acceptable properties.
+
+Acceptance Criteria:
+Approval marks the listing Approved and
+publishes it in search.
